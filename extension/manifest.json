@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "КГУ · Импорт статей",
+  "description": "Загрузка статей и отдельных PDF в созданный выпуск журнала КГУ.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://api-mag.kursksu.ru/admin/pages/*"
+      ],
+      "js": [
+        "pdf-lib.min.js",
+        "source.js",
+        "package.js",
+        "admin.js",
+        "panel.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
